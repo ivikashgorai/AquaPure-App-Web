@@ -1,0 +1,12 @@
+**/.gradle/
+**/build/
+**/.idea/
+**/.kotlin/
+**/local.properties
+**/scripts/serviceAccountKey.json
+*.iml
+**/node_modules/
+**/dist/
+**/.env
+**/.env.local
+**/.vercel/
